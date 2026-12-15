@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/Boolean-Converter.svg?branch=master)](https://travis-ci.org/karupanerura/Boolean-Converter) [![Coverage Status](http://codecov.io/github/karupanerura/Boolean-Converter/coverage.svg?branch=master)](https://codecov.io/github/karupanerura/Boolean-Converter?branch=master) [![MetaCPAN Release](https://badge.fury.io/pl/Boolean-Converter.svg)](https://metacpan.org/release/Boolean-Converter)
+[![Actions Status](https://github.com/karupanerura/Boolean-Converter/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Boolean-Converter/actions) [![Coverage Status](http://codecov.io/github/karupanerura/Boolean-Converter/coverage.svg?branch=master)](https://codecov.io/github/karupanerura/Boolean-Converter?branch=master) [![MetaCPAN Release](https://badge.fury.io/pl/Boolean-Converter.svg)](https://metacpan.org/release/Boolean-Converter)
 # NAME
 
 Boolean::Converter - boolean object converter
